@@ -8,7 +8,7 @@ here you can find more information about our software
 ## Content
 - [Config Values](ConfigValues)
 - [How to setup Batch runs](CSV-Batch-Experiments)
-- [Class Structure](Class Structure)
+- [Class Structure](Class-Structure)
 - [Build from Scratch](Build-From-Scratch)
 - [How to run APGG](Run-APGG)
 - [FAQ](FAQ)
