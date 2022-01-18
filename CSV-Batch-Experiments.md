@@ -1,6 +1,6 @@
 # CSV Batch Experiments
 
-By writing a CSV-file containing multiple rows of parameters (therefore each of them a different experiment) used in the project, APGG is able to execute this batch of experiments without human supervision. Every row written in the csv results in a seperate experiment with different parameters and logic components. A example of a valid CSV is included in the project files. See the [ConfigValues documentation](https://ips.hs-kempten.de/asymmetric-public-goods/apgg/wikis/ConfigValues) for details.
+By writing a CSV-file containing multiple rows of parameters (therefore each of them a different experiment) used in the project, APGG is able to execute this batch of experiments without human supervision. Every row written in the csv results in a seperate experiment with different parameters and logic components. A example of a valid CSV is included in the project files. See the [ConfigValues documentation](ConfigValues) for details.
 
 The current version of the system needs no specific order of config values in the csv file. Every class that is configurable will request the needed values from the current config object on it´s own in every experiment.
 
