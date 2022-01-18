@@ -1,36 +1,37 @@
-* **Archivers**
-  * [Archiver](Archiver)
-  * [ConfigArchiver](ConfigArchiver)
-  * [LODArchiver](LODArchiver)
-  * [SimpleArchiver](SimpleArchiver)
+* [**Home**](Home)
+* [Run APGG](Run-APGG)
 * [Build From Scratch](Build-From-Scratch)
 * [CSV Batch Experiments](CSV-Batch-Experiments)
 * [Class Structure](Class-Structure)
 * [ConfigValues](ConfigValues)
 * [FAQ](FAQ)
+
+* **Archivers**
+  * [Archiver](Archiver)
+    * [ConfigArchiver](ConfigArchiver)
+    * [LODArchiver](LODArchiver)
+    * [SimpleArchiver](SimpleArchiver)
 * **Grids**
-  * [DefaultGrid](DefaultGrid)
   * [Grid](Grid)
-  * [SpatialGrid](SpatialGrid)
-* Mutators
+    * [DefaultGrid](DefaultGrid)
+    * [SpatialGrid](SpatialGrid)
+* **Mutators**
   * [Mutator](Mutator)
-  * [RandomMutator](RandomMutator)
-  * [ThresholdMutator](ThresholdMutator)
-* PayoffCalculators
-  * [AsymmetricPayoffCalculator](AsymmetricPayoffCalculator)
-  * [DefaultPayoffCalculator](DefaultPayoffCalculator)
-  * [GroupLevelPayoffCalculator](GroupLevelPayoffCalculator)
+    * [RandomMutator](RandomMutator)
+    * [ThresholdMutator](ThresholdMutator)
+* **PayoffCalculators**
   * [PayoffCalculator](PayoffCalculator)
-* Repopulators
-  * ProportionateRepopulator[LODArchiver](LODArchiver)
-  * RandomRepopulator[LODArchiver](LODArchiver)
-  * Repopulator[LODArchiver](LODArchiver)
-  * SpatialRepopulator[LODArchiver](LODArchiver)
-* Run APGG[LODArchiver](LODArchiver)
-* Selectors
-  * EliteSelector[LODArchiver](LODArchiver)
-  * RandomSelector[LODArchiver](LODArchiver)
-  * Selector[LODArchiver](LODArchiver)
-* World
-  * World Class[LODArchiver](LODArchiver)
-* Home[LODArchiver](LODArchiver)
+    * [AsymmetricPayoffCalculator](AsymmetricPayoffCalculator)
+    * [DefaultPayoffCalculator](DefaultPayoffCalculator)
+    * [GroupLevelPayoffCalculator](GroupLevelPayoffCalculator)
+* **Repopulators**
+  * [Repopulator](Repopulator)
+    * [ProportionateRepopulator](ProportionateRepopulator)
+    * [RandomRepopulator](RandomRepopulator)
+    * [SpatialRepopulator](SpatialRepopulator)
+* **Selectors**
+  * [Selector](Selector)
+    * [EliteSelector](EliteSelector)
+    * [RandomSelector](RandomSelector)
+* **World**
+  * [World Class](World-Class)
