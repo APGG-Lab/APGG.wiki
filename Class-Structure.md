@@ -2,7 +2,7 @@
 
 **Class structure UML diagram**
 
-![APGG_UML__2_.svg](uploads/592b46fffd0a3d8a3c520fa9ff0ffa05/APGG_UML__2_.svg)
+![APGG_UML__2_.svg](https://i.imgur.com/BOl1dlp.png)
 
 This is the standard class layout of this software. As you can see, the World class is in the center of everything. This is because it controls the flow of every experiment that is executed. The Matchup Generator, the Optimizer and the Payoff Calculator each represent a step in every round of play. The Grid is necessary to store organisms and, if implemented, their spatial information. The archiver and the Visualizer are used to get a useable output from experiments. The visualisation is a optional part of the system and usually implemented in a fast data processing script outside of C++. 
 
