@@ -23,7 +23,7 @@ The config can be splitted in 3 big chunks:
 * **Category**: BasicPublicGoodsGame
 * **Type**: int
 * **Limits**: > 0, <= number of organisms
-* **Related Class**: [Selector](Selectors/Selector)
+* **Related Class**: [Selector](Selector)
 * **Further Information**: -
 ***
 
@@ -32,7 +32,7 @@ The config can be splitted in 3 big chunks:
 * **Category**: BasicPublicGoodsGame
 * **Type**: int
 * **Limits**: > 0, <= number of organisms, numberOfOrganisms % groupSize = 0
-* **Related Class**: [MatchupGenerator](MatchupGenerators/MatchupGenerator)
+* **Related Class**: [MatchupGenerator](MatchupGenerator)
 * **Further Information**: Atm. the groupSize must be aliquot
 ***
 
@@ -41,7 +41,7 @@ The config can be splitted in 3 big chunks:
 * **Category**: BasicPublicGoodsGame
 * **Type**: int
 * **Limits**: > 0
-* **Related Class**: [Grid](Grids/Grid)
+* **Related Class**: [Grid](Grid)
 * **Further Information**: if you don't use spatial, please assume `size = width*height`
 ***
 
@@ -50,7 +50,7 @@ The config can be splitted in 3 big chunks:
 * **Category**: BasicPublicGoodsGame
 * **Type**: int
 * **Limits**: > 0
-* **Related Class**: [Grid](Grids/Grid)
+* **Related Class**: [Grid](Grid)
 * **Further Information**: if you don't use spatial, please assume `size = width*height`
 ***
 
@@ -59,7 +59,7 @@ The config can be splitted in 3 big chunks:
 * **Category**: BasicPublicGoodsGame
 * **Type**: int
 * **Limits**: > 0
-* **Related Class**: [PayoffCalculator](PayoffCalculators/PayoffCalculator)
+* **Related Class**: [PayoffCalculator](PayoffCalculator)
 * **Further Information**: -
 ***
 
@@ -68,7 +68,7 @@ The config can be splitted in 3 big chunks:
 * **Category**: BasicPublicGoodsGame
 * **Type**: int
 * **Limits**: > 0
-* **Related Class**: [PayoffCalculator](PayoffCalculators/PayoffCalculator)
+* **Related Class**: [PayoffCalculator](PayoffCalculator)
 * **Further Information**: -
 ***
 
@@ -77,7 +77,7 @@ The config can be splitted in 3 big chunks:
 * **Category**: BasicPublicGoodsGame
 * **Type**: int
 * **Limits**: > 0
-* **Related Class**: [PayoffCalculator](PayoffCalculators/PayoffCalculator)
+* **Related Class**: [PayoffCalculator](PayoffCalculator)
 * **Further Information**: -
 ***
 
@@ -86,7 +86,7 @@ The config can be splitted in 3 big chunks:
 * **Category**: BasicPublicGoodsGame
 * **Type**: int
 * **Limits**: > 0
-* **Related Class**: [PayoffCalculator](PayoffCalculators/PayoffCalculator)
+* **Related Class**: [PayoffCalculator](PayoffCalculator)
 * **Further Information**: -
 ***
 
@@ -95,8 +95,8 @@ The config can be splitted in 3 big chunks:
 * **Category**: ClassTypes
 * **Type**: int
 * **Limits**: 0 <= SelectorType <= 1
-* **Related Class**: [Selector](Selectors/Selector)
-* **Further Information**: 0 = [EliteSelector](Selectors/EliteSelector), 1 = [RandomSelector](Selectors/RandomSelector)(recommended)
+* **Related Class**: [Selector](Selector)
+* **Further Information**: 0 = [EliteSelector](EliteSelector), 1 = [RandomSelector](RandomSelector)(recommended)
 ***
 
 ### repopulatorType
@@ -104,8 +104,8 @@ The config can be splitted in 3 big chunks:
 * **Category**: ClassTypes
 * **Type**: int
 * **Limits**: 0 <= repopulatorType <= 2
-* **Related Class**: [Repopulator](Repopulators/Repopulator)
-* **Further Information**: 0 = [RandomRepopulator](Repopulators/RandomRepopulator), 1 = [ProportionateRepopulator](Repopulators/ProportionateRepopulator)(recommended), 2 = [SpatialRepopulator](Repopulators/SpatialRepopulator)
+* **Related Class**: [Repopulator](Repopulator)
+* **Further Information**: 0 = [RandomRepopulator](RandomRepopulator), 1 = [ProportionateRepopulator](ProportionateRepopulator)(recommended), 2 = [SpatialRepopulator](SpatialRepopulator)
 ***
 
 ### gridType
@@ -114,7 +114,7 @@ The config can be splitted in 3 big chunks:
 * **Type**: int
 * **Limits**: 0 <= gridType <= 1
 * **Related Class**: [Grid](Grids/Grid)
-* **Further Information**: 0 = [DefaultGrid](Grids/DefaultGrid), 1 = [SpatialGrid](Grids/SpatialGrid)
+* **Further Information**: 0 = [DefaultGrid](DefaultGrid), 1 = [SpatialGrid](SpatialGrid)
 ***
 
 ### payoffType
@@ -122,8 +122,8 @@ The config can be splitted in 3 big chunks:
 * **Category**: ClassTypes
 * **Type**: int
 * **Limits**: 0 <= payoffType <= 1
-* **Related Class**: [PayoffCalculator](PayoffCalculators/PayoffCalculator)
-* **Further Information**: 0 = [DefaultPayoffCalculator](PayoffCalculators/DefaultPayoffCalculator), 1 = [GroupLevelPayoffCalculator](PayoffCalculators/GroupLevelPayoffCalculator), 
+* **Related Class**: [PayoffCalculator](PayoffCalculator)
+* **Further Information**: 0 = [DefaultPayoffCalculator](DefaultPayoffCalculator), 1 = [GroupLevelPayoffCalculator](GroupLevelPayoffCalculator), 
 ***
 
 ### payoffIndividualism
@@ -131,7 +131,7 @@ The config can be splitted in 3 big chunks:
 * **Category**: ClassTypes
 * **Type**: float
 * **Limits**: 0 <= payoffIndividualism <= 1
-* **Related Class**: [GroupPayoffCalculator](PayoffCalculators/GroupPayoffCalculator)
+* **Related Class**: [GroupPayoffCalculator](GroupPayoffCalculator)
 * **Further Information**: -
 ***
 
@@ -140,8 +140,8 @@ The config can be splitted in 3 big chunks:
 * **Category**: ClassTypes
 * **Type**: int
 * **Limits**: 0 <= mutatorType <= 1
-* **Related Class**: [Mutator](Mutators/Mutator)
-* **Further Information**: 0 = [RandomMutator](Mutators/RandomMutator)/ 1 = [ThresholdMutator](Mutators/ThresholdMutator) (recommended)
+* **Related Class**: [Mutator](Mutator)
+* **Further Information**: 0 = [RandomMutator](RandomMutator)/ 1 = [ThresholdMutator](ThresholdMutator) (recommended)
 ***
 
 ### mutationRate
@@ -149,7 +149,7 @@ The config can be splitted in 3 big chunks:
 * **Category**: BasicPublicGoodsGame
 * **Type**: int
 * **Limits**: 0 <= mutationRate <= 100
-* **Related Class**: [Mutator](Mutators/Mutator)
+* **Related Class**: [Mutator](Mutator)
 * **Further Information**: 0 means no mutation at all, 100 means every organism will mutate every round
 ***
 
