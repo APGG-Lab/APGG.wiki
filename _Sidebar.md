@@ -8,38 +8,39 @@
 * [ConfigValues](ConfigValues)
 * [FAQ](FAQ)
 
-* **Archivers**
-  * [Archiver](Archiver)
-    * [ConfigArchiver](ConfigArchiver)
-    * [LODArchiver](LODArchiver)
-    * [SimpleArchiver](SimpleArchiver)
+Classes
+  * **Archivers**
+    * [Archiver](Archiver)
+      * [ConfigArchiver](ConfigArchiver)
+      * [LODArchiver](LODArchiver)
+      * [SimpleArchiver](SimpleArchiver)
 
-* **Grids**
-  * [Grid](Grid)
-    * [DefaultGrid](DefaultGrid)
-    * [SpatialGrid](SpatialGrid)
+  * **Grids**
+    * [Grid](Grid)
+      * [DefaultGrid](DefaultGrid)
+      * [SpatialGrid](SpatialGrid) 
 
-* **Mutators**
-  * [Mutator](Mutator)
-    * [RandomMutator](RandomMutator)
-    * [ThresholdMutator](ThresholdMutator)
+  * **Mutators**
+    * [Mutator](Mutator)
+      * [RandomMutator](RandomMutator)
+      * [ThresholdMutator](ThresholdMutator) 
 
-* **PayoffCalculators**
-  * [PayoffCalculator](PayoffCalculator)
-    * [AsymmetricPayoffCalculator](AsymmetricPayoffCalculator)
-    * [DefaultPayoffCalculator](DefaultPayoffCalculator)
-    * [GroupLevelPayoffCalculator](GroupLevelPayoffCalculator)
+  * **PayoffCalculators**
+    * [PayoffCalculator](PayoffCalculator)
+      * [AsymmetricPayoffCalculator](AsymmetricPayoffCalculator)
+      * [DefaultPayoffCalculator](DefaultPayoffCalculator)
+      * [GroupLevelPayoffCalculator](GroupLevelPayoffCalculator)
 
-* **Repopulators**
-  * [Repopulator](Repopulator)
-    * [ProportionateRepopulator](ProportionateRepopulator)
-    * [RandomRepopulator](RandomRepopulator)
-    * [SpatialRepopulator](SpatialRepopulator)
+  * **Repopulators**
+    * [Repopulator](Repopulator)
+      * [ProportionateRepopulator](ProportionateRepopulator)
+      * [RandomRepopulator](RandomRepopulator)
+      * [SpatialRepopulator](SpatialRepopulator)
 
-* **Selectors**
-  * [Selector](Selector)
-    * [EliteSelector](EliteSelector)
-    * [RandomSelector](RandomSelector)
+  * **Selectors**
+    * [Selector](Selector)
+      * [EliteSelector](EliteSelector)
+      * [RandomSelector](RandomSelector)  
 
-* **World**
-  * [World Class](World-Class)
+  * **World**
+    * [World Class](World-Class)
