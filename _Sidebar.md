@@ -8,7 +8,7 @@
 * [ConfigValues](ConfigValues)
 * [FAQ](FAQ)
 
-Classes
+* Classes
   * **Archivers**
     * [Archiver](Archiver)
       * [ConfigArchiver](ConfigArchiver)
