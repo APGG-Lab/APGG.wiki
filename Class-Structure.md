@@ -12,7 +12,7 @@ The three standard classes used by the Optimizer are the Selector, the Repopulat
 
 Each of these classes and components, except the World class at the moment, is designed to be swapable with a different implementation. This allows new functionality to be added without requiring changes in the flow of the system. This means each base class has to assume certain ways data is transfered in the flow of the World class, the details of this are documented in each of the base class articles.
 
- * [World](World Class)
+ * [World](World-Class)
  * [PayoffCalculator](PayoffCalculators/PayoffCalculator)
  * [Archiver](Archiver)
  * [Selector](Selector)
