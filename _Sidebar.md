@@ -13,27 +13,33 @@
     * [ConfigArchiver](ConfigArchiver)
     * [LODArchiver](LODArchiver)
     * [SimpleArchiver](SimpleArchiver)
+
 * **Grids**
   * [Grid](Grid)
     * [DefaultGrid](DefaultGrid)
     * [SpatialGrid](SpatialGrid)
+
 * **Mutators**
   * [Mutator](Mutator)
     * [RandomMutator](RandomMutator)
     * [ThresholdMutator](ThresholdMutator)
+
 * **PayoffCalculators**
   * [PayoffCalculator](PayoffCalculator)
     * [AsymmetricPayoffCalculator](AsymmetricPayoffCalculator)
     * [DefaultPayoffCalculator](DefaultPayoffCalculator)
     * [GroupLevelPayoffCalculator](GroupLevelPayoffCalculator)
+
 * **Repopulators**
   * [Repopulator](Repopulator)
     * [ProportionateRepopulator](ProportionateRepopulator)
     * [RandomRepopulator](RandomRepopulator)
     * [SpatialRepopulator](SpatialRepopulator)
+
 * **Selectors**
   * [Selector](Selector)
     * [EliteSelector](EliteSelector)
     * [RandomSelector](RandomSelector)
+
 * **World**
   * [World Class](World-Class)
