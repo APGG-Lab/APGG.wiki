@@ -1,14 +1,14 @@
 [![Logo](https://mirko.dev/apgg_logo_full.png)](Home)
 
- [**Home**](Home)
- [Run APGG](Run-APGG)
- [Build From Scratch](Build-From-Scratch)
- [CSV Batch Experiments](CSV-Batch-Experiments)
- [Class Structure](Class-Structure)
- [ConfigValues](ConfigValues)
- [FAQ](FAQ)
+* [**Home**](Home)
+* [Run APGG](Run-APGG)
+* [Build From Scratch](Build-From-Scratch)
+* [CSV Batch Experiments](CSV-Batch-Experiments)
+* [Class Structure](Class-Structure)
+* [ConfigValues](ConfigValues)
+* [FAQ](FAQ)
 
-Classes
+* Classes
   * **Archivers**
     * [Archiver](Archiver)
       * [ConfigArchiver](ConfigArchiver)
