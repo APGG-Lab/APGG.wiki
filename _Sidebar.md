@@ -1,10 +1,10 @@
 * Archivers
   * [Archiver](Archiver)
-  * ConfigArchiver
-  * LODArchiver
-  * SimpleArchiver
-* Build From Scratch
-* CSV Batch Experiments
+  * [ConfigArchiver](ConfigArchiver)
+  * [LODArchiver](LODArchiver)
+  * [SimpleArchiver](SimpleArchiver)
+* [Build From Scratch](Build-From-Scratch)
+* [CSV Batch Experiments](CSV-Batch-Experiments)
 * Class Structure
 * ConfigValues
 * FAQ
