@@ -1,4 +1,4 @@
-![Logo](https://mirko.dev/apgg_logo_full.png)
+[![Logo](https://mirko.dev/apgg_logo_full.png)](Home)
 
 * [**Home**](Home)
 * [Run APGG](Run-APGG)
