@@ -1,3 +1,5 @@
+![Logo](https://mirko.dev/apgg_logo_full.png)
+
 * [**Home**](Home)
 * [Run APGG](Run-APGG)
 * [Build From Scratch](Build-From-Scratch)
