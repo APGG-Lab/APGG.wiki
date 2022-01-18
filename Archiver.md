@@ -4,9 +4,9 @@ A archiver can archive implementation specific data into a file.
 
 At the moment you can use these three archiver variants:
 
-- [LODArchiver](Archivers/LODArchiver)
-- [SimpleArchiver](Archivers/SimpleArchiver)
-- [ConfigArchiver](Archivers/ConfigArchiver)
+- [LODArchiver](LODArchiver)
+- [SimpleArchiver](SimpleArchiver)
+- [ConfigArchiver](ConfigArchiver)
 
 ## Config Values:
 These values are valid for all sub-types of archivers.
