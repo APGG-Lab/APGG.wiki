@@ -9,7 +9,10 @@ The config can be split in 3 big chunks:
  * Output
 
 ## Values
-### numGenerations
+
+### General Public Goods Game Setup
+
+#### numGenerations
 * **Description**: Defines the number of rounds which will be played
 * **Category**: BasicPublicGoodsGame
 * **Type**: int
@@ -18,7 +21,7 @@ The config can be split in 3 big chunks:
 * **Further Information**: -
 ***
 
-### eliminationCount
+#### eliminationCount
 * **Description**: Defines the number organisms which will be picked for repopulation every round
 * **Category**: BasicPublicGoodsGame
 * **Type**: int
@@ -27,7 +30,7 @@ The config can be split in 3 big chunks:
 * **Further Information**: -
 ***
 
-### groupSize
+#### groupSize
 * **Description**: Defines the size of a standard group for a public goods game
 * **Category**: BasicPublicGoodsGame
 * **Type**: int
@@ -36,7 +39,7 @@ The config can be split in 3 big chunks:
 * **Further Information**: Atm. the groupSize must be aliquot
 ***
 
-### width
+#### width
 * **Description**: Defines the width of the grid
 * **Category**: BasicPublicGoodsGame
 * **Type**: int
@@ -45,7 +48,7 @@ The config can be split in 3 big chunks:
 * **Further Information**: if you don't use spatial, please assume `size = width*height`
 ***
 
-### height
+#### height
 * **Description**: Defines the height of the grid
 * **Category**: BasicPublicGoodsGame
 * **Type**: int
@@ -54,7 +57,7 @@ The config can be split in 3 big chunks:
 * **Further Information**: if you don't use spatial, please assume `size = width*height`
 ***
 
-### cooperateCost
+#### cooperateCost
 * **Description**: Defines the cost for cooperators
 * **Category**: BasicPublicGoodsGame
 * **Type**: int
@@ -63,7 +66,7 @@ The config can be split in 3 big chunks:
 * **Further Information**: -
 ***
 
-### synergyFactor
+#### synergyFactor
 * **Description**: Defines the synergyfactor (r)
 * **Category**: BasicPublicGoodsGame
 * **Type**: int
@@ -72,7 +75,7 @@ The config can be split in 3 big chunks:
 * **Further Information**: -
 ***
 
-### punishmentCost
+#### punishmentCost
 * **Description**: Defines the punishment costs
 * **Category**: BasicPublicGoodsGame
 * **Type**: int
@@ -81,7 +84,7 @@ The config can be split in 3 big chunks:
 * **Further Information**: -
 ***
 
-### punishmentFine
+#### punishmentFine
 * **Description**: Defines the punishment fine
 * **Category**: BasicPublicGoodsGame
 * **Type**: int
@@ -90,7 +93,9 @@ The config can be split in 3 big chunks:
 * **Further Information**: -
 ***
 
-### selectorType
+### ClassTypes
+
+#### selectorType
 * **Description**: Defines the selector class
 * **Category**: ClassTypes
 * **Type**: int
@@ -99,7 +104,7 @@ The config can be split in 3 big chunks:
 * **Further Information**: 0 = [EliteSelector](EliteSelector), 1 = [RandomSelector](RandomSelector)(recommended)
 ***
 
-### repopulatorType
+#### repopulatorType
 * **Description**: Defines the repopulator class
 * **Category**: ClassTypes
 * **Type**: int
@@ -108,7 +113,7 @@ The config can be split in 3 big chunks:
 * **Further Information**: 0 = [RandomRepopulator](RandomRepopulator), 1 = [ProportionateRepopulator](ProportionateRepopulator)(recommended), 2 = [SpatialRepopulator](SpatialRepopulator)
 ***
 
-### gridType
+#### gridType
 * **Description**: Defines the grid class
 * **Category**: ClassTypes
 * **Type**: int
@@ -117,7 +122,7 @@ The config can be split in 3 big chunks:
 * **Further Information**: 0 = [DefaultGrid](DefaultGrid), 1 = [SpatialGrid](SpatialGrid)
 ***
 
-### payoffType
+#### payoffType
 * **Description**: Defines the payoff class
 * **Category**: ClassTypes
 * **Type**: int
@@ -126,7 +131,7 @@ The config can be split in 3 big chunks:
 * **Further Information**: 0 = [DefaultPayoffCalculator](DefaultPayoffCalculator), 1 = [GroupLevelPayoffCalculator](GroupLevelPayoffCalculator), 
 ***
 
-### payoffIndividualism
+#### payoffIndividualism
 * **Description**: Defines the payoff individualism
 * **Category**: ClassTypes
 * **Type**: float
@@ -135,7 +140,7 @@ The config can be split in 3 big chunks:
 * **Further Information**: -
 ***
 
-### mutatorType
+#### mutatorType
 * **Description**: Defines the mutator class
 * **Category**: ClassTypes
 * **Type**: int
@@ -144,7 +149,7 @@ The config can be split in 3 big chunks:
 * **Further Information**: 0 = [RandomMutator](RandomMutator)/ 1 = [ThresholdMutator](ThresholdMutator) (recommended)
 ***
 
-### mutationRate
+#### mutationRate
 * **Description**: Defines the mutation rate
 * **Category**: BasicPublicGoodsGame
 * **Type**: int
@@ -153,7 +158,9 @@ The config can be split in 3 big chunks:
 * **Further Information**: 0 means no mutation at all, 100 means every organism will mutate every round
 ***
 
-### folderName
+#### Output
+
+#### folderName
 * **Description**: Name of the experiment
 * **Category**: Output
 * **Type**: string
@@ -162,7 +169,7 @@ The config can be split in 3 big chunks:
 * **Further Information**: APGG will save all data into this folder
 ***
 
-### logSuffix
+#### logSuffix
 * **Description**: Appends a suffix to every experiment csv
 * **Category**: Output
 * **Type**: string
@@ -171,7 +178,7 @@ The config can be split in 3 big chunks:
 * **Further Information**: -
 ***
 
-### timeToFile
+#### timeToFile
 * **Description**: Appends a timestamp to every experiment csv
 * **Category**: Output
 * **Type**: string
@@ -180,7 +187,7 @@ The config can be split in 3 big chunks:
 * **Further Information**: Makes it easier to find a file after many runs
 ***
 
-### timeToFolder
+#### timeToFolder
 * **Description**: Appends a timestamp to every experiment folder
 * **Category**: Output
 * **Type**: string
