@@ -5,7 +5,7 @@ Each column in the csv file represents a single config vavlue, they can be in an
 ## Categories
 The config can be splitted in 3 big chunks:
  * General Public Goods Game Setup
- * ClassTypes
+ * ClassTypes (Classes define which: Mutator, Selector, Grid, Repopulator, Payoff are to be used)
  * Output
 
 ## Values
