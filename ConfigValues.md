@@ -3,7 +3,7 @@
 Each column in the csv file represents a single config vavlue, they can be in any order. If a needed config value is not represented in the file, the class should contain a default value it will use. Each world/experiment recieves it´s own Config class object to request configuration values from, these will be set and saved for every class that needs them during the initalisation of a World object
 
 ## Categories
-The config can be splitted in 3 big chunks:
+The config can be split in 3 big chunks:
  * General Public Goods Game Setup
  * ClassTypes (Classes define which: Mutator, Selector, Grid, Repopulator, Payoff are to be used)
  * Output
