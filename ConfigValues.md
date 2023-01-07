@@ -14,7 +14,6 @@ The config can be split in 3 big chunks:
 
 #### numGenerations
 * **Description**: Defines the number of rounds which will be played
-* **Category**: BasicPublicGoodsGame
 * **Type**: int
 * **Limits**: > 0
 * **Related Class**: [World](World)
@@ -23,7 +22,6 @@ The config can be split in 3 big chunks:
 
 #### eliminationCount
 * **Description**: Defines the number organisms which will be picked for repopulation every round
-* **Category**: BasicPublicGoodsGame
 * **Type**: int
 * **Limits**: > 0, <= number of organisms
 * **Related Class**: [Selector](Selector)
@@ -32,7 +30,6 @@ The config can be split in 3 big chunks:
 
 #### groupSize
 * **Description**: Defines the size of a standard group for a public goods game
-* **Category**: BasicPublicGoodsGame
 * **Type**: int
 * **Limits**: > 0, <= number of organisms, numberOfOrganisms % groupSize = 0
 * **Related Class**: [MatchupGenerator](MatchupGenerator)
@@ -41,7 +38,6 @@ The config can be split in 3 big chunks:
 
 #### width
 * **Description**: Defines the width of the grid
-* **Category**: BasicPublicGoodsGame
 * **Type**: int
 * **Limits**: > 0
 * **Related Class**: [Grid](Grid)
@@ -50,7 +46,6 @@ The config can be split in 3 big chunks:
 
 #### height
 * **Description**: Defines the height of the grid
-* **Category**: BasicPublicGoodsGame
 * **Type**: int
 * **Limits**: > 0
 * **Related Class**: [Grid](Grid)
@@ -59,7 +54,6 @@ The config can be split in 3 big chunks:
 
 #### cooperateCost
 * **Description**: Defines the cost for cooperators
-* **Category**: BasicPublicGoodsGame
 * **Type**: int
 * **Limits**: > 0
 * **Related Class**: [PayoffCalculator](PayoffCalculator)
@@ -68,7 +62,6 @@ The config can be split in 3 big chunks:
 
 #### synergyFactor
 * **Description**: Defines the synergyfactor (r)
-* **Category**: BasicPublicGoodsGame
 * **Type**: int
 * **Limits**: > 0
 * **Related Class**: [PayoffCalculator](PayoffCalculator)
@@ -77,7 +70,6 @@ The config can be split in 3 big chunks:
 
 #### punishmentCost
 * **Description**: Defines the punishment costs
-* **Category**: BasicPublicGoodsGame
 * **Type**: int
 * **Limits**: > 0
 * **Related Class**: [PayoffCalculator](PayoffCalculator)
@@ -86,7 +78,6 @@ The config can be split in 3 big chunks:
 
 #### punishmentFine
 * **Description**: Defines the punishment fine
-* **Category**: BasicPublicGoodsGame
 * **Type**: int
 * **Limits**: > 0
 * **Related Class**: [PayoffCalculator](PayoffCalculator)
@@ -97,7 +88,6 @@ The config can be split in 3 big chunks:
 
 #### selectorType
 * **Description**: Defines the selector class
-* **Category**: ClassTypes
 * **Type**: int
 * **Limits**: 0 <= SelectorType <= 1
 * **Related Class**: [Selector](Selector)
@@ -106,7 +96,6 @@ The config can be split in 3 big chunks:
 
 #### repopulatorType
 * **Description**: Defines the repopulator class
-* **Category**: ClassTypes
 * **Type**: int
 * **Limits**: 0 <= repopulatorType <= 2
 * **Related Class**: [Repopulator](Repopulator)
@@ -115,7 +104,6 @@ The config can be split in 3 big chunks:
 
 #### gridType
 * **Description**: Defines the grid class
-* **Category**: ClassTypes
 * **Type**: int
 * **Limits**: 0 <= gridType <= 1
 * **Related Class**: [Grid](Grids/Grid)
@@ -124,7 +112,6 @@ The config can be split in 3 big chunks:
 
 #### payoffType
 * **Description**: Defines the payoff class
-* **Category**: ClassTypes
 * **Type**: int
 * **Limits**: 0 <= payoffType <= 1
 * **Related Class**: [PayoffCalculator](PayoffCalculator)
@@ -133,7 +120,6 @@ The config can be split in 3 big chunks:
 
 #### payoffIndividualism
 * **Description**: Defines the payoff individualism
-* **Category**: ClassTypes
 * **Type**: float
 * **Limits**: 0 <= payoffIndividualism <= 1
 * **Related Class**: [GroupPayoffCalculator](GroupPayoffCalculator)
@@ -142,7 +128,6 @@ The config can be split in 3 big chunks:
 
 #### mutatorType
 * **Description**: Defines the mutator class
-* **Category**: ClassTypes
 * **Type**: int
 * **Limits**: 0 <= mutatorType <= 1
 * **Related Class**: [Mutator](Mutator)
@@ -151,18 +136,16 @@ The config can be split in 3 big chunks:
 
 #### mutationRate
 * **Description**: Defines the mutation rate
-* **Category**: BasicPublicGoodsGame
 * **Type**: int
 * **Limits**: 0 <= mutationRate <= 100
 * **Related Class**: [Mutator](Mutator)
 * **Further Information**: 0 means no mutation at all, 100 means every organism will mutate every round
 ***
 
-#### Output
+### Output
 
 #### folderName
 * **Description**: Name of the experiment
-* **Category**: Output
 * **Type**: string
 * **Limits**: not empty
 * **Related Class**: [Archiver](Archiver)
@@ -171,7 +154,6 @@ The config can be split in 3 big chunks:
 
 #### logSuffix
 * **Description**: Appends a suffix to every experiment csv
-* **Category**: Output
 * **Type**: string
 * **Limits**: -
 * **Related Class**: [Archiver](Archiver)
@@ -180,7 +162,6 @@ The config can be split in 3 big chunks:
 
 #### timeToFile
 * **Description**: Appends a timestamp to every experiment csv
-* **Category**: Output
 * **Type**: string
 * **Limits**: -
 * **Related Class**: [Archiver](Archiver)
@@ -189,7 +170,6 @@ The config can be split in 3 big chunks:
 
 #### timeToFolder
 * **Description**: Appends a timestamp to every experiment folder
-* **Category**: Output
 * **Type**: string
 * **Limits**: -
 * **Related Class**: [Archiver](Archiver)
