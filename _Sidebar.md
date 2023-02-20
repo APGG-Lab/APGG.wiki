@@ -8,6 +8,9 @@
 * [ConfigValues](ConfigValues)
 * [FAQ](FAQ)
 
+<details>
+  <summary>Class Structure & C++ Code</summary>
+
 * Classes
   * **Archivers**
     * [Archiver](Archiver)
@@ -44,3 +47,4 @@
 
   * **World**
     * [World Class](World-Class)
+</details>
