@@ -6,6 +6,7 @@
 Here you can find more information about our software
 
 ## Content
+- [Getting Started](Getting-Started)
 - [How to run APGG](Run-APGG)
 - [Build from Scratch](Build-From-Scratch)
 - [Config Values](ConfigValues)
