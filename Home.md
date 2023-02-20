@@ -9,6 +9,6 @@ here you can find more information about our software
 - [How to run APGG](Run-APGG)
 - [Build from Scratch](Build-From-Scratch)
 - [Config Values](ConfigValues)
-- [How to setup Batch runs](CSV-Batch-Experiments)
+- [Configuring and Running APGG](CSV-Batch-Experiments)
 - [Class Structure](Class-Structure)
 - [FAQ](FAQ)
