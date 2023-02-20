@@ -1,12 +1,13 @@
 [![Logo](https://mirko.dev/apgg_logo_full.png)](Home)
 
 * [**Home**](Home)
-* [Run APGG](Run-APGG)
-* [Build From Scratch](Build-From-Scratch)
-* [CSV Batch Experiments](CSV-Batch-Experiments)
-* [Class Structure](Class-Structure)
-* [ConfigValues](ConfigValues)
-* [FAQ](FAQ)
+- [Getting Started](Getting-Started)
+- [How to run APGG](Run-APGG)
+- [Build from Scratch](Build-From-Scratch)
+- [Config Values](ConfigValues)
+- [Configuring and Running APGG](CSV-Batch-Experiments)
+- [Class Structure](Class-Structure)
+- [FAQ](FAQ)
 
 <details>
   <summary>Class Structure & C++ Code</summary>
