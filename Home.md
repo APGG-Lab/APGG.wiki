@@ -3,7 +3,7 @@
 ![Logo](https://mirko.dev/apgg_logo_full.png)
 
 
-here you can find more information about our software
+Here you can find more information about our software
 
 ## Content
 - [How to run APGG](Run-APGG)
