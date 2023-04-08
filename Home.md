@@ -13,4 +13,5 @@ Here you can find more information about our software
 - [Configuring and Running APGG](CSV-Batch-Experiments)
 - [Plotting Data](https://github.com/APGG-Lab/APGG/wiki/Plotting-Data)
 - [Class Structure](Class-Structure)
+- [Proof of Concept Replication](https://github.com/APGG-Lab/APGG/wiki/Proof-of-Concept-Replication)
 - [FAQ](FAQ)
