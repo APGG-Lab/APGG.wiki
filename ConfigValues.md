@@ -16,7 +16,7 @@ The config can be split in 3 big chunks:
 * **Description**: Defines the number of rounds which will be played
 * **Type**: int
 * **Limits**: > 0
-* **Related Class**: [World](World)
+* **Related Class**: [World](World-Class)
 * **Further Information**: -
 ***
 
