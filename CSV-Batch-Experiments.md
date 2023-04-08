@@ -4,6 +4,8 @@ By generating a CSV-file, via the Python script mentioned below, containing mult
 
 The current version of the system needs no specific order of config values in the csv file. Every class that is configurable will request the needed values from the current config object on it´s own in every experiment.
 
+After running this script a setup.npy file will be generated. This file can be ignored but not deleted, as it will be used for plotting later on.
+
 ## Generate a config
 APGG has a python script, which allows an easy config CSV-file generation.
 
