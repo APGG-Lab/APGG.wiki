@@ -1,0 +1,10 @@
+To replicate the Proof of Concept Results first run APGG with this setup ([Getting Started](https://github.com/APGG-Lab/APGG/wiki/Getting-Started), [How to run APGG](https://github.com/APGG-Lab/APGG/wiki/Run-APGG)):
+
+| **Parameters** | **$r$**    | **$\mu$** | **Pop. Size** | **Group Size** | **$\gamma$** | **$\beta$** | **Generations** | **Replicates** | **Mutator**    | **Selector**    | **Repopulator**           |
+|----------------|------------|-----------|---------------|----------------|--------------|-------------|-----------------|----------------|----------------|-----------------|---------------------------|
+| Value:         | 1.5 to 7.0 | 0.02      | 1000          | 5              | 0.2          | 0.8         | 50.000          | 100            | Random Mutator | Random Selector | Proportionate Repopulator |
+
+Once the Experiment has finished running navigate into the experiments folder where all the data is stored! Within this folder you will find a set of Python Scripts and the Experiment data of the aforementioned experiment. Run the Python Scripts with said data and you should be able to see a graph similar to this one:
+
+![Figure showing results](https://github.com/APGG-Lab/APGG/blob/master/paper/img/Figure6.png)
+
