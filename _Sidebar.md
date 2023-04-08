@@ -6,6 +6,7 @@
 - [Build from Scratch](Build-From-Scratch)
 - [Config Values](ConfigValues)
 - [Configuring and Running APGG](CSV-Batch-Experiments)
+- [Plotting Data](https://github.com/APGG-Lab/APGG/wiki/Plotting-Data)
 - [Class Structure](Class-Structure)
 - [FAQ](FAQ)
 
