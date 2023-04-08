@@ -122,7 +122,7 @@ The config can be split in 3 big chunks:
 * **Description**: Defines the payoff individualism
 * **Type**: float
 * **Limits**: 0 <= payoffIndividualism <= 1
-* **Related Class**: [GroupPayoffCalculator](GroupPayoffCalculator)
+* **Related Class**: [GroupLevelPayoffCalculator](GroupLevelPayoffCalculator)
 * **Further Information**: -
 ***
 
