@@ -5,4 +5,4 @@
 3. Run the buildConfig.py to generate the config.csv.
 4. Run the executable.
 5. After the conclusion of the experiments in order to visualize the data first run combineExperiments.py on the generated folder.
-6. Run plot.py to get a chart of your data. Adjust as needed.
+6. Run plot.py to get a chart of your data. Adjust as needed. ([Plotting Data](https://github.com/APGG-Lab/APGG/wiki/Plotting-Data))
