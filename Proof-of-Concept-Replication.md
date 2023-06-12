@@ -1,8 +1,8 @@
 To replicate the Proof of Concept Results first run APGG with this setup ([Getting Started](https://github.com/APGG-Lab/APGG/wiki/Getting-Started), [How to run APGG](https://github.com/APGG-Lab/APGG/wiki/Run-APGG)):
 
-| **Parameters** | **$r$**    | **$\mu$** | **Pop. Size** | **Group Size** | **$\gamma$** | **$\beta$** | **Generations** | **Replicates** | **Mutator**    | **Selector**    | **Repopulator**           |
+| **Parameters** | synergyFactor (**$r$**)    | **mutationRate ($\mu$)** | **Pop. Size** | **Group Size** | **punishmentCost ($\gamma$)** | **punishmentFine ($\beta$)** | **Generations** | **num_experiments** | **Mutator**    | **Selector**    | **Repopulator**           |
 |----------------|------------|-----------|---------------|----------------|--------------|-------------|-----------------|----------------|----------------|-----------------|---------------------------|
-| Value:         | 1.5 to 7.0 | 0.02      | 1000          | 5              | 0.2          | 0.8         | 500,000          | 10            | Random Mutator | Random Selector | Proportionate Repopulator |
+| Value:         | 1.5 to 7.0 | 0.02      | 1000 (width: 40, height: 25)          | 5              | 0.2          | 0.8         | 500,000          | 10            | Random Mutator | Random Selector | Proportionate Repopulator |
 
 This will the all be saved in the setup.npy file and later used for plotting. This file can be ignored but not deleted or modified for successfull plotting!
 
