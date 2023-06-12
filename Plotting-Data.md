@@ -17,9 +17,9 @@ To plot the data we first need to combine it using the `combineExperiments.py` s
 `python combineExperiments.py FOLDERNAME`
 
 Where `FOLDERNAME` should be the name of the folder containing the data!
-This step will generate dedicated files to be used by the next script, `plt.py`. We will again call the script using:
+This step will generate dedicated files to be used by the next script, `plot.py`. We will again call the script using:
 
-`python plo.py FOLDERNAME`
+`python plot.py FOLDERNAME`
 
 Where `FOLDERNAME` corresponds to the same folder that we just combined our data in.
 
