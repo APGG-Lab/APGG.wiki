@@ -31,5 +31,5 @@ Once the Experiment has finished running navigate into the experiments folder wh
 
 ### Additional Remarks
 
-1) "buildConfig.py" is by default configured for the first proof of concept experiment
-2) Both proof of concept experiment may require plenty of computing time on your machine, it is therefore recommended to, if possible, run APGG on multiple cores. This can be done by specifying the amount of cores when starting the code in the commandline. For example "apgg.exe 12" would start APGG on 12 cores and "apgg.exe 4" would start it on 4 respectively. 
+1) "buildConfig.py" is by default configured for the first proof of concept experiment.
+2) Both proof of concept experiment may require plenty of computing time on your machine, it is therefore recommended to, if possible, run APGG on multiple cores. This can be done by specifying the number of cores when starting the code in the command line. For example "apgg.exe 12" would start APGG on 12 cores and "apgg.exe 4" would start it on 4, respectively. 
