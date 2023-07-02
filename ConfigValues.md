@@ -32,7 +32,7 @@ The config can be split in 3 big chunks:
 * **Description**: Defines the size of a standard group for a public goods game
 * **Type**: int
 * **Limits**: > 0, <= number of organisms, numberOfOrganisms % groupSize = 0
-* **Related Class**: [MatchupGenerator](MatchupGenerator)
+* **Related Class**: [Grid](Grid)
 * **Further Information**: Atm. the groupSize must be aliquot
 ***
 
