@@ -18,5 +18,5 @@ sudo apt-get update
 sudo apt-get install build-essential
 ```
 * Make sure you've G++ 8 or higher `g++ -v`
-* cd into the APGG Folder `cd apgg`
+* cd into the APGG Folder `cd APGG` _(This is to get into the main folder of repository after cloning from git. If you are already in the git root folder, you do **not** need to cd into the source code folder within also called APGG ('`APGG/APGG`'))_ 
 * Execute the build script `make release` for release build or `make debug` for debug build
