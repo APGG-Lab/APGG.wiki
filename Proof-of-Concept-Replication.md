@@ -1,7 +1,7 @@
 # First Proof of Concept Experiment
 To replicate the Proof of Concept Results first run APGG with this setup ([Getting Started](https://github.com/APGG-Lab/APGG/wiki/Getting-Started), [How to run APGG](https://github.com/APGG-Lab/APGG/wiki/Run-APGG)):
 
-| **Parameters** | synergyFactor (**$r$**)     | **mutationRate ($\mu$)** | **Pop. Size**                 | **Group Size** | **eliminationCount** | **payoffIndividualism** | **punishmentCost ($\gamma$)** | **punishmentFine ($\beta$)** | **Generations** | **num_experiments** | **Mutator**    | **Selector**    | **Repopulator**           |
+| **Parameters** | synergyFactor (**$r$**)     | **mutationRate ($\mu$)** | **Pop. Size**                 | **Group Size** | **eliminationCount** | **payoffIndividualism** | **punishmentCost ($\gamma$)** | **punishmentFine ($\beta$)** | **numGenerations** | **num_experiments** | **Mutator**    | **Selector**    | **Repopulator**           |
 |----------------|-----------------------------|--------------------------|-------------------------------|----------------|----------------------|-------------------------|-------------------------------|------------------------------|-----------------|---------------------|----------------|-----------------|---------------------------|
 | Value:         | 1.5 to 7.0 (steps of 0.125) | 0.02                     | 1000 (width: 100, height: 10) | 5              | 100                  | 1.0                     | 0.2                           | 0.8                          | 100,000         | 100                 | Random Mutator | Random Selector | Proportionate Repopulator |
 
