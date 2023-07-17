@@ -2,10 +2,10 @@
 
 ## Python Pre-Requisites:
 These are the versions that the python files were written and tested with, other version might also work but were not tested.
-* Python 3.6.13
-* numpy 1.17.0
-* pandas 1.1.5
-* matplotlib 3.3.4
+* Python 3.11.4
+* numpy 1.25.1
+* pandas 2.0.3
+* matplotlib 3.7.2
 
 ## Step by Step Instructions
 
