@@ -2,6 +2,9 @@
 
 ## Python Pre-Requisites:
 These are the versions that the python files were written and tested with, other version might also work but were not tested.
+
+**Anaconda install script: `conda create --name apgg python=3.11.4 numpy=1.25.1 pandas=2.0.3 matplotlib=3.7.2`**
+
 * Python 3.11.4
 * numpy 1.25.1
 * pandas 2.0.3
